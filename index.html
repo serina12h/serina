@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy New Year 2027, Serina</title>
+  <meta name="theme-color" content="#120d2c">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=DM+Sans:wght@400;500&family=Parisienne&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <canvas id="stars" aria-hidden="true"></canvas>
+  <div class="glow glow-one" aria-hidden="true"></div>
+  <div class="glow glow-two" aria-hidden="true"></div>
+
+  <main class="card" id="card">
+    <div class="corner corner-top" aria-hidden="true"></div>
+    <div class="corner corner-bottom" aria-hidden="true"></div>
+
+    <header class="hero">
+      <p class="eyebrow">A NEW YEAR &amp; A NEW MEMORY</p>
+      <h1><span>Happy New Year</span><strong>2027</strong></h1>
+      <p class="dedication">For my dearest <em>Serina</em> <span aria-hidden="true">❤️</span></p>
+
+      <><button class="play-button" id="playButton"
+onclick="document.getElementById('musicPlayer').style.display='block'; document.getElementById('song').src='https://www.youtube.com/embed/2Vv-BfVoq4g?autoplay=1'">
+        <span class="play-icon" aria-hidden="true"></span>
+        <span class="play-label">
+          <small>OUR SPECIAL SONG</small>
+          <b>Perfect <i>— Ed Sheeran</i></b>
+        </span>
+        <span class="equalizer" aria-hidden="true">
+          <i></i><i></i><i></i><i></i>
+        </span>
+      </button>
+      <div class="music-player" id="musicPlayer" aria-hidden="true">
+        <iframe id="song" title="Perfect - Ed Sheeran"
+          src="https://www.youtube.com/embed/2Vv-BfVoq4g"
+          allow="autoplay; encrypted-media; picture-in-picture"
+          allowfullscreen>
+        </iframe>
+      </div>
+    </header>
+
+    <article class="letter">
+      <p class="letter-lead">As the clock welcomes a brand-new year, I want to dedicate this special moment to you.</p>
+
+      <p>You are a beautiful part of my life, and your presence makes my days brighter.</p>
+      <p>I hope this new year brings you happiness, success, peace, and everything your heart wishes for.</p>
+      <p>I wish for more smiles, more beautiful memories, and more unforgettable moments together.</p>
+      <p>Sometimes words are not enough to express what someone means to us, but I hope this little surprise makes you feel how special you are.</p>
+
+      <div class="quote">
+        <span aria-hidden="true">“</span>
+        <p>You are one of the most beautiful chapters of my story.</p>
+      </div>
+
+      <p>May every day of 2027 bring you a new reason to smile.</p>
+      <p class="signoff">With all my love,<br><strong>Forever Special, Serina.</strong> <span aria-hidden="true">❤️</span></p>
+    </article>
+
+    <footer>
+      <div class="divider"><span>✦</span></div>
+      <p>A song for you, a message from my heart.</p>
+      <b>Made with love, especially for you.</b>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
